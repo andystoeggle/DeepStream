@@ -17,7 +17,7 @@
 
 /**
  * @file
- * <b>Utility functions required by DeepStream Inferance API </b>
+ * <b>Utility functions required by DeepStream Inference API </b>
  */
 
 #ifndef __NVDSINFER_UTILS_H__
